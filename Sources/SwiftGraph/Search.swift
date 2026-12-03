@@ -373,6 +373,7 @@ public extension Graph {
         var visited: [Bool] = [Bool](repeating: false, count: vertexCount)
         let queue: Queue<Int> = Queue<Int>()
         var pathDict: [Int: Edge] = [Int: Edge]()
+        visited[fromIndex] = true
         queue.push(fromIndex)
         while !queue.isEmpty {
             let v: Int = queue.pop()
@@ -415,6 +416,7 @@ public extension Graph {
         var visited: [Bool] = [Bool](repeating: false, count: vertexCount)
         let queue: Queue<Int> = Queue<Int>()
         var pathDict: [Int: Edge] = [Int: Edge]()
+        visited[fromIndex] = true
         queue.push(fromIndex)
         while !queue.isEmpty {
             let v: Int = queue.pop()
@@ -460,6 +462,7 @@ public extension Graph {
         let queue: Queue<Int> = Queue<Int>()
         var pathDict: [Int: Edge] = [Int: Edge]()
         var paths: [[Edge]] = [[Edge]]()
+        visited[fromIndex] = true
         queue.push(fromIndex)
         while !queue.isEmpty {
             let v: Int = queue.pop()

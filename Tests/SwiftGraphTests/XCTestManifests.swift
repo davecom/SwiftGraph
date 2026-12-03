@@ -106,6 +106,7 @@ extension SwiftGraphSearchTests {
         ("testDfsVisitOrderWithCycle", testDfsVisitOrderWithCycle),
         ("testDFSWithCycle", testDFSWithCycle),
         ("testFindAllBfs", testFindAllBfs),
+        ("testFindAllBfsDoesNotRevisitStartVertex", testFindAllBfsDoesNotRevisitStartVertex),
         ("testFindAllDfs", testFindAllDfs),
         ("testTraverseBfsOnCycle", testTraverseBfsOnCycle),
         ("testTraverseDfsOnCycle", testTraverseDfsOnCycle),

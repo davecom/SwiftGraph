@@ -477,4 +477,13 @@ class SwiftGraphSearchTests: XCTestCase {
             XCTAssertTrue(endCities.contains("San Francisco"), "Should contain a route to San Francisco")
         }
     }
+
+    func testFindAllBfsDoesNotRevisitStartVertex() {
+        let g = UnweightedGraph<String>(vertices: ["A", "B", "C"])
+        g.addEdge(from: "A", to: "B", directed: false)
+        g.addEdge(from: "B", to: "C", directed: false)
+        let result = g.findAllBfs(from: "A") { _ in true }
+        XCTAssertEqual(result.count, 3, "Each vertex must be reported exactly once")
+        XCTAssertEqual(result.first?.count, 0, "The path to the start vertex is empty")
+    }
 }
